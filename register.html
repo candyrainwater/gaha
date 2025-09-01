@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>登録 - ガハ管理システム</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>登録</h1>
+  <input id="newUser" type="text" placeholder="新しいユーザー名">
+  <button onclick="createUser()">登録</button>
+  <p id="createResult"></p>
+  <a href="index.html"><button class="backButton">トップページへ戻る</button></a>
+</div>
+<div id="loadingOverlay"><div class="spinner"></div></div>
+<script src="script.js"></script>
+</body>
+</html>

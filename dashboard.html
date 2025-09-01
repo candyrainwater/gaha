@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>残高確認・管理 - ガハ管理システム</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>残高確認・管理</h1>
+  <input id="username" type="text" placeholder="ユーザー名">
+  <button onclick="checkBalance()">ログイン</button>
+  <p id="balance">残高: -</p>
+  <div class="buttons">
+    <button onclick="updateBalance(5)">+5ガハ</button>
+    <button onclick="updateBalance(-5)">-5ガハ</button>
+  </div>
+  <a href="index.html"><button class="backButton">トップページへ戻る</button></a>
+</div>
+<div id="loadingOverlay"><div class="spinner"></div></div>
+<script src="script.js"></script>
+</body>
+</html>
