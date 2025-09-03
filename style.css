@@ -2,7 +2,7 @@ body {
   font-family: "Segoe UI", sans-serif;
   margin: 0;
   padding: 0;
-  background: #f2f7ff;
+  background: #d8d8d8;
   -webkit-user-select: none;
   -moz-user-select: none;
   -ms-user-select: none;
@@ -11,65 +11,92 @@ body {
 
 .container {
   max-width: 480px;
-  margin: 30px auto;
+  margin: 40px auto;
   padding: 20px;
   text-align: left;
   background: #ffffff;
-  border-radius: 12px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  border-radius: 3px;
+  box-shadow: 0 6px 18px rgba(255, 255, 255, 0.36);
 }
 
 h1 {
   font-size: 1.8em;
   margin-bottom: 20px;
-  color: #333;
+  color: #3e3e3e;
+  text-align: center;
 }
 
 h2 {
   margin-top: 20px;
   font-size: 1.3em;
-  color: #444;
+  color: #3f3f3f;
+}
+
+h3{
+        display: block; 
+  margin: 8px auto;
+  width: 90%;
 }
 
 p {
   font-size: 1em;
   line-height: 1.5em;
   margin-bottom: 15px;
+  display: block;
+  margin: 0px auto;
+  width: 90%;
 }
 
 input {
-  width: 100%;
-  padding: 12px;
+  width: 90%;
+  padding: 13px;
   font-size: 1em;
   border: 1px solid #aaa;
-  border-radius: 8px;
-  margin-bottom: 15px;
+  border-radius: 3px;
   box-sizing: border-box;
+  display: block;
+  margin: 8px auto;
 }
 
 button {
   padding: 12px 20px;
-  margin: 8px 0;
+  display: block;
+  margin: 8px auto;
   font-size: 1em;
   border: none;
-  border-radius: 8px;
-  background: #4a90e2;
+  border-radius: 3px;
+  background: #797979;
   color: white;
   cursor: pointer;
   transition: background 0.2s;
+  width: 90%;
+
 }
 
 button:hover {
-  background: #357ab8;
+  background: #747474;
 }
 
-#balance,
 #createResult {
-  font-size: 1.1em;
+  font-size: 25.1px;
   margin-top: 10px;
 }
 
-/* ボタン群のレイアウト */
+#balance {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #23ab5c;
+  background: #e9fef1;
+  padding-top: 25px;
+  padding-bottom: 25px;
+  border-radius: 10px;
+  border: 1px solid #a9d4bc;
+  text-align: center;
+  display: block;
+  margin: 20px auto;
+  width: 90%;
+}
+
 .buttons {
   display: flex;
   flex-wrap: wrap;
@@ -80,14 +107,13 @@ button:hover {
   flex: 1 1 45%;
 }
 
-/* ローディングオーバーレイ */
 #loadingOverlay {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0,0,0,0.4);
+  background: rgba(0, 0, 0, 0.4);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -104,10 +130,9 @@ button:hover {
   visibility: visible;
 }
 
-/* ローディングスピナー */
 .spinner {
-  border: 8px solid #f3f3f3;
-  border-top: 8px solid #4a90e2;
+  border: 8px solid #aaaaaa;
+  border-top: 8px solid #ffffff;
   border-radius: 50%;
   width: 60px;
   height: 60px;
@@ -115,30 +140,35 @@ button:hover {
 }
 
 @keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
-/* トップページへ戻るボタン */
 .backButton {
-  display: inline-block;
   margin-top: 15px;
-  background: #999;
+  background: #4c5e8d;
+  display: block;
+  margin: 8px auto;
 }
 
 .backButton:hover {
-  background: #666;
+  background: #6073a4;
   color: white;
 }
 
-/* レスポンシブ対応 */
 @media screen and (max-width: 480px) {
   .container {
     margin: 15px;
     padding: 15px;
   }
 
-  input, button {
+  input,
+  button {
     font-size: 0.95em;
     padding: 10px;
   }

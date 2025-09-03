@@ -1,20 +1,41 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ガハ管理システム</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="container">
-  <h1>ガハ管理システム</h1>
-  <p>aaaaaaaa</p>
 
-  <div class="buttonGroup">
-    <a href="dashboard.html"><button>残高確認・管理</button></a>
-    <a href="register.html"><button>登録</button></a>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我破管理システム</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+      window.addEventListener('DOMContentLoaded', () => {
+    console.log("まとり");
+  });
+  </script>
+</head>
+
+<body>
+  <div class="container">
+    <h1>我破(ガハ)管理システム</h1>
+    <h3>我破とは？</h3>
+    <p>
+      ゲームの点数や順位を共通の単位で管理するためのポイントです。<br>
+      ポイントは以下のルールで計算されます。
+    </p>
+    <ul>
+      <li>麻雀：25,000点スタート（1,000点 = 1我破）</li>
+      <li>ポーカー：250点スタート（10点 = 1我破）<br>
+        250点の内訳：25×6 + 10×7 + 5×6</li>
+      <li>マリオカート：賭けポイントなし<br>
+        1位 +20我破 ／ 2位 +5我破 ／ 3位 ±0我破 ／ 4位 -25我破</li>
+        順位はCPUを除いて決定します。
+    </ul>
+
+    <p>利用者番号を入力して、自分の我破残高を確認・管理できます。</p>
+
+    <div class="buttonGroup">
+      <a href="dashboard.html" style="text-decoration: none;"><button>残高確認・管理</button></a>
+    </div>
   </div>
-</div>
 </body>
+
 </html>

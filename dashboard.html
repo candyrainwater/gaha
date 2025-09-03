@@ -3,22 +3,43 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>残高確認・管理 - ガハ管理システム</title>
+<title>残高確認・管理 - 我破管理システム</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="container">
   <h1>残高確認・管理</h1>
-  <input id="username" type="text" placeholder="ユーザー名">
+
+  <!-- ユーザー名入力 --><p>担当から渡されたカードの番号でログインしてください。</p>
+  <input id="username" type="text" placeholder="利用者番号">
   <button onclick="checkBalance()">ログイン</button>
-  <p id="balance">残高: -</p>
-  <div class="buttons">
-    <button onclick="updateBalance(5)">+5ガハ</button>
-    <button onclick="updateBalance(-5)">-5ガハ</button>
+
+  <!-- 残高表示 -->
+  <p id="balance">残高: </p>
+
+  <!-- 増減用入力 -->
+  <div class="updateSection">
+    <input id="changeAmount" type="number" placeholder="ここに入力した数値が追加／マイナスされます">
+    <button onclick="applyChange()">反映</button>
   </div>
-  <a href="index.html"><button class="backButton">トップページへ戻る</button></a>
+
+  <!-- トップページに戻る -->
+  <a href="index.html" style="text-decoration: none;"><button class="backButton">トップページへ戻る</button></a>
 </div>
+
 <div id="loadingOverlay"><div class="spinner"></div></div>
 <script src="script.js"></script>
+
+<script>
+// 反映ボタン用関数
+function applyChange() {
+  const amount = Number(document.getElementById("changeAmount").value);
+  if (!amount) {
+    alert("増減する数値を入力してください。");
+    return;
+  }
+  updateBalance(amount);
+}
+</script>
 </body>
 </html>

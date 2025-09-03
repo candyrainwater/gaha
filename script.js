@@ -12,7 +12,7 @@ function hideLoading() {
 async function createUser() {
   const name = document.getElementById("newUser").value.trim();
   if (!name) {
-    alert("ユーザー名を入力してください！");
+    alert("利用者番号を入力してください。");
     return;
   }
 
@@ -25,7 +25,7 @@ async function createUser() {
     const data = await res.json();
     if (data.success) {
       document.getElementById("createResult").textContent = 
-        `ユーザー「${name}」を登録しました！（初期残高: ${data.gaha} ガハ）`;
+        `ユーザー「${name}」を登録しました。（初期残高: ${data.gaha} 我破）`;
     } else {
       document.getElementById("createResult").textContent = 
         `エラー: ${data.message}`;
@@ -38,7 +38,7 @@ async function createUser() {
 async function checkBalance() {
   const name = document.getElementById("username").value.trim();
   if (!name) {
-    alert("ユーザー名を入力してください！");
+    alert("利用者番号を入力してください。");
     return;
   }
 
@@ -47,9 +47,9 @@ async function checkBalance() {
     const res = await fetch(`${apiUrl}?name=${encodeURIComponent(name)}`);
     const data = await res.json();
     if (data.gaha !== undefined) {
-      document.getElementById("balance").textContent = `残高: ${data.gaha} ガハ`;
+      document.getElementById("balance").textContent = `残高: ${data.gaha} 我破`;
     } else {
-      alert("ユーザーが見つかりません！");
+      alert("その利用者番号は存在していません。");
     }
   } finally {
     hideLoading();
@@ -59,7 +59,7 @@ async function checkBalance() {
 async function updateBalance(amount) {
   const name = document.getElementById("username").value.trim();
   if (!name) {
-    alert("ユーザー名を入力してください！");
+    alert("利用者番号を入力してください。");
     return;
   }
 
@@ -71,9 +71,9 @@ async function updateBalance(amount) {
     });
     const data = await res.json();
     if (data.gaha !== undefined) {
-      document.getElementById("balance").textContent = `残高: ${data.gaha} ガハ`;
+      document.getElementById("balance").textContent = `残高: ${data.gaha} 我破`;
     } else {
-      alert("更新に失敗しました！");
+      alert("更新に失敗しました。");
     }
   } finally {
     hideLoading();
